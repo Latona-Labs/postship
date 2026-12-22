@@ -12,9 +12,9 @@ pick up are right, and that the pages answer the questions people ask them.
 ## 1. Can AI crawlers read the site?
 
 For the homepage and a sample of each page type (use-case, comparison, guide, blog):
-- Fetch the page as plain HTML with the user agents of **GPTBot, OAI-SearchBot,
-  ClaudeBot, Claude-SearchBot, PerplexityBot and Google-Extended** (e.g.
-  `curl -A "<user agent>"`).
+- Request the page's raw HTML once as each of these crawlers, by setting the user
+  agent: **GPTBot, OAI-SearchBot, ClaudeBot, Claude-SearchBot and PerplexityBot**.
+  Only read the response.
 - Each must return **200** with the page's real text in the HTML. Compare the word count
   with what a browser shows. Almost no text means the page only renders in the browser:
   explain it to the user and suggest pre-rendering the marketing pages; don't change
@@ -23,8 +23,9 @@ For the homepage and a sample of each page type (use-case, comparison, guide, bl
   Cloudflare, check AI Crawl Control / "Block AI bots" and Bot Fight Mode (see
   `../launch/references/cloudflare.md`), and show the user the setting before changing it.
 - Check `robots.txt` doesn't block these crawlers. Default: allow them all on public
-  pages. If the user wants to block training but stay in AI search, block GPTBot and
-  Google-Extended and keep the search crawlers allowed.
+  pages. If the user wants to block training but stay in AI search, block GPTBot,
+  ClaudeBot and Google-Extended (a `robots.txt` name for Google's AI use, not a separate
+  crawler) and keep the search crawlers allowed.
 
 ## 2. llms.txt and llms-full.txt
 
