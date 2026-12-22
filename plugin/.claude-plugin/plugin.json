@@ -1,0 +1,12 @@
+{
+  "name": "postship",
+  "version": "0.2.0",
+  "description": "You shipped your app. Now put the marketing on autopilot: a free Claude Code plugin for your website, SEO, AI search, emails and analytics.",
+  "author": {
+    "name": "Latona Labs LLC",
+    "url": "https://latonalabs.com"
+  },
+  "license": "MIT",
+  "homepage": "https://postship.ai",
+  "repository": "https://github.com/Latona-Labs/postship"
+}

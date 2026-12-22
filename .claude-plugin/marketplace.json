@@ -1,0 +1,15 @@
+{
+  "name": "postship",
+  "description": "You shipped your app. Now put the marketing on autopilot: a free Claude Code plugin for your website, SEO, AI search, emails and analytics.",
+  "owner": {
+    "name": "Latona Labs LLC",
+    "url": "https://latonalabs.com"
+  },
+  "plugins": [
+    {
+      "name": "postship",
+      "source": "./plugin",
+      "description": "You shipped your app. Now put the marketing on autopilot: a free Claude Code plugin for your website, SEO, AI search, emails and analytics."
+    }
+  ]
+}
