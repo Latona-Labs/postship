@@ -63,8 +63,8 @@ Writing rules:
 
 Before showing anything, check the tagline and value props:
 - **Cold read.** Give only the tagline, positioning and value props to a subagent with
-  no other context, and ask: what does this product do, who is it for, and what's
-  confusing? If its answer doesn't match the brief, rewrite and check again.
+  no other context (no subagents? Read them yourself as if you'd never seen the app),
+  and ask: what does this product do, who is it for, and what's confusing? If the answer doesn't match the brief, rewrite and check again.
 - **True to the app.** Every feature and claim exists in the code or the live site.
 - **Fits the brief.** Tone matches; it's clearly different from the alternatives.
 - **No hype words** from the list above.

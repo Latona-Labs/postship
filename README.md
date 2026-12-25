@@ -26,6 +26,17 @@ In Claude Code:
 /plugin install postship@postship
 ```
 
+## Install (GitHub Copilot CLI)
+
+In your terminal:
+
+```
+copilot plugin marketplace add Latona-Labs/postship
+copilot plugin install postship@postship
+```
+
+Then open Copilot in your app's repo and say "set up marketing for this app".
+
 ## Use it
 
 Open a Claude Code session in your app's repo and run:
@@ -60,7 +71,8 @@ After you ship something new, run `/postship:update` or say "update the marketin
 
 ## Keeps itself up to date
 
-After the first run, Postship adds a short note to your app's `CLAUDE.md`. From then
+After the first run, Postship adds a short note to your app's `CLAUDE.md`
+(or `AGENTS.md`). From then
 on, when your agent ships a feature, changes pricing or adds a service that touches
 user data, it updates the product page, homepage, privacy policy, subprocessors list
 and `llms.txt`, and drafts the announcement post.

@@ -78,8 +78,10 @@ If the user asks for one step only, run just that skill, but check what it needs
 
 ## Keep it updated from now on
 
-Once the steps are done, add this block to the app's `CLAUDE.md` (create it if there
-isn't one; if it's `AGENTS.md`, use that). Show the user the block when you add it.
+Once the steps are done, add this block to the instructions file your agent reads in
+the app's repo: the one that's already there (`CLAUDE.md`, `AGENTS.md` or
+`.github/copilot-instructions.md`), or a new `CLAUDE.md` in Claude Code and `AGENTS.md`
+in other tools. Show the user the block when you add it.
 
 ```markdown
 ## Marketing (Postship)

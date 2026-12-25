@@ -8,18 +8,28 @@ emails and analytics, then keeps them current every time you ship.
 
 ## Install
 
+Claude Code:
+
 ```
 /plugin marketplace add Latona-Labs/postship
 /plugin install postship@postship
 ```
 
+GitHub Copilot CLI:
+
+```
+copilot plugin marketplace add Latona-Labs/postship
+copilot plugin install postship@postship
+```
+
 ## Use it
 
-Open a Claude Code session in your app's repo and run `/postship:launch`. It reads the
+Open your app's repo and say "set up marketing for this app" (in Claude Code you can also
+run `/postship:launch`). It reads the
 repo and your live site, asks three questions (why you built it, who it's for, what
 problem it solves), then works through each step and shows you the result.
 
-After you ship something new, run `/postship:update`.
+After you ship something new, say "update the marketing".
 
 ## What it won't do
 

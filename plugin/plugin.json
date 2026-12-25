@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "postship",
+  "version": "0.3.0",
+  "description": "You shipped your app. Now put the marketing on autopilot: a free plugin for your website, SEO, AI search, emails and analytics.",
+  "author": {
+    "name": "Latona Labs LLC",
+    "url": "https://latonalabs.com"
+  },
+  "homepage": "https://postship.ai",
+  "repository": "https://github.com/Latona-Labs/postship",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "seo",
+    "aeo",
+    "landing-page",
+    "content-marketing",
+    "email",
+    "analytics",
+    "launch"
+  ]
+}

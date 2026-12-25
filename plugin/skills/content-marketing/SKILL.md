@@ -59,9 +59,9 @@ what they approved.
 
 ## 3. Write the pages
 
-Write every approved page. Split the work across parallel subagents by page type or segment, each
-given the brief, messaging, content plan and one finished example page of its type, so
-every page matches. Keep each page 600–1,400 words.
+Write every approved page. If you can run subagents, split the work across them by page
+type or segment, each given the brief, messaging, content plan and one finished example
+page of its type, so every page matches. If not, write the pages one type at a time. Keep each page 600–1,400 words.
 
 ### Use-case page (`/for/<segment>`)
 1. Small label ("For galas and fundraising events"), then an H1 promising the outcome
@@ -123,7 +123,7 @@ every page matches. Keep each page 600–1,400 words.
 ## 5. Check, then show
 
 - Check a sample from each page type in the browser, and check every internal link works.
-- Have a subagent read 3 random pages cold and flag anything generic, wrong for the
+- Read 3 random pages cold (with a subagent if you have them) and flag anything generic, wrong for the
   segment, or repeated word-for-word across pages.
 - Show the user links to one example of each page type and the LinkedIn draft, and
   say which pages were written. Ask "Look good?"
