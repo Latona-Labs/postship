@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "postship",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "You shipped your app. Now put the marketing on autopilot: a plugin for your website, SEO, AI search, emails and analytics.",
   "author": {
     "name": "Latona Labs LLC",
@@ -44,9 +44,7 @@
           "I just shipped a feature. Update the marketing."
         ],
         "brandColor": "#0B0B0B",
-        "brandColorDark": "#B8F5D0",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "brandColorDark": "#B8F5D0"
       },
       "onboardingSkill": "./skills/launch/SKILL.md",
       "publication": {
