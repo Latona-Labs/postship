@@ -11,6 +11,13 @@ and pick up again in a later session.
 
 ## Before you start
 
+**No app repo here?** If you can't see the app's code (a plain chat, or an empty folder),
+say so and ask the user to open the app's repo in their coding agent. Without it, you can
+still draft the brief and messaging in the chat from their live site and answers. Don't
+guess what the app does or claim to have changed any files.
+
+What the user asks for always comes before these steps.
+
 1. If `marketing/CHECKLIST.md` exists, read it and carry on from the first unchecked step.
    If every step is already ticked, run the `update` skill instead.
 2. Otherwise create `marketing/` and write `CHECKLIST.md` from the template below.

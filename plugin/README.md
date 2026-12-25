@@ -22,6 +22,13 @@ copilot plugin marketplace add Latona-Labs/postship
 copilot plugin install postship@postship
 ```
 
+Codex:
+
+```
+codex plugin marketplace add Latona-Labs/postship
+codex plugin add postship@postship
+```
+
 ## Use it
 
 Open your app's repo and say "set up marketing for this app" (in Claude Code you can also

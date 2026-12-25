@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "postship",
-  "version": "0.3.0",
-  "description": "You shipped your app. Now put the marketing on autopilot: a free plugin for your website, SEO, AI search, emails and analytics.",
+  "version": "0.3.1",
+  "description": "You shipped your app. Now put the marketing on autopilot: a plugin for your website, SEO, AI search, emails and analytics.",
   "author": {
     "name": "Latona Labs LLC",
     "url": "https://latonalabs.com"
@@ -19,5 +19,39 @@
     "email",
     "analytics",
     "launch"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Postship",
+        "shortDescription": "Marketing for apps you build",
+        "longDescription": "Postship helps solo builders and indie hackers do the marketing for an app they've already built.\n\nOpen your app's repo and say \"set up marketing for this app\". Postship reads the code and your live site, asks three questions (why you built it, who it's for, what problem it solves) and writes one product brief. It then works through messaging, legal pages, the website, SEO, AI search, analytics, emails, content and growth ideas, and shows you each result before moving on. After you ship something new, it updates the pages that changed.\n\nPostship needs access to your app's repo, so it works best in Codex. It never posts, sends email, creates accounts or buys anything for you: those steps go into a to-do list with the text ready to paste. Legal pages are starting drafts, not legal advice.",
+        "developerName": "Latona Labs LLC",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Write marketing pages",
+          "Check SEO and AI search",
+          "Draft legal pages and emails",
+          "Keep marketing up to date"
+        ],
+        "websiteURL": "https://postship.ai",
+        "supportURL": "https://postship.ai/contact",
+        "privacyPolicyURL": "https://postship.ai/privacy",
+        "termsOfServiceURL": "https://postship.ai/terms",
+        "defaultPrompt": [
+          "Set up marketing for this app.",
+          "Check this app's SEO and link previews.",
+          "I just shipped a feature. Update the marketing."
+        ],
+        "brandColor": "#0B0B0B",
+        "brandColorDark": "#B8F5D0",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "onboardingSkill": "./skills/launch/SKILL.md",
+      "publication": {
+        "release_notes": "First release in the ChatGPT and Codex directory: 12 skills that set up an app's marketing and keep it up to date."
+      }
+    }
+  }
 }

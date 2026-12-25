@@ -37,6 +37,15 @@ copilot plugin install postship@postship
 
 Then open Copilot in your app's repo and say "set up marketing for this app".
 
+## Install (Codex)
+
+In your terminal:
+
+```
+codex plugin marketplace add Latona-Labs/postship
+codex plugin add postship@postship
+```
+
 ## Use it
 
 Open a Claude Code session in your app's repo and run:
